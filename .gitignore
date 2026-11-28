@@ -6,7 +6,9 @@
 .env
 .env.*
 
-# Editors and OS files
+# Editors and OS files.
+# Shared agent instructions live in AGENTS.md, not in editor-specific folders.
+.cursor/
 .idea/
 .vs/
 *.user

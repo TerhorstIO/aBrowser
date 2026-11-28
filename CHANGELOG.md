@@ -12,3 +12,8 @@ This project does not use semantic versions yet.
 - Repository governance: contribution workflow, code of conduct, security
   policy, and copyright terms. Copyright stays with the repository owner.
   Anyone can propose changes through pull requests.
+
+### Changed
+
+- Shared agent instructions live in `AGENTS.md`. Editor-specific `.cursor`
+  files stay untracked.
