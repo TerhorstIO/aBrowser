@@ -1,0 +1,27 @@
+name: Bug report
+description: Something in aBrowser behaves incorrectly.
+title: "fix: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or fixture
+      description: A URL or a short HTML snippet that shows the bug.
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and the commit you ran.
+    validations:
+      required: false

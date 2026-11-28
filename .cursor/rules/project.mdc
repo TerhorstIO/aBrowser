@@ -1,0 +1,24 @@
+---
+description: Engine boundaries and copyright for aBrowser
+alwaysApply: true
+---
+
+# aBrowser
+
+- Write the browser engine in this repository. Parsing, style, layout, and the display list are project code.
+- `winit` may create the window. `wgpu` may draw the display list. `rustls` may provide TLS.
+- Do not add Chromium, Blink, Gecko, WebKit, Servo, or another browser engine as the renderer.
+- Copyright stays with the owner of https://github.com/TerhorstIO/aBrowser. Do not add a public license.
+- Read `docs/ARCHITECTURE.md` before adding a subsystem.
+- Read `docs/COPYRIGHT.md` before changing contribution terms.
+
+```toml
+# Rejected: another browser engine.
+servo = "0.1"
+```
+
+```toml
+# Accepted: window and GPU only.
+winit = "0.30"
+wgpu = "24"
+```

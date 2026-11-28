@@ -1,0 +1,23 @@
+---
+description: Rust style for the aBrowser engine
+globs: "**/*.rs"
+alwaysApply: false
+---
+
+# Rust
+
+- Edition 2021. Keep `unsafe` out of parser, style, and layout code.
+- Own data with `String` and `Vec` in the DOM. Pass indexes (`NodeId`) across the tree instead of storing parent pointers.
+- Return `Result` with context for network and file IO. Library paths do not panic on bad HTML or CSS; they skip the bad construct and continue.
+- Put tests in the same module as the parser, URL resolver, cascade, and layout.
+- Run `cargo fmt`, `cargo test`, and `cargo clippy --all-targets -- -D warnings` before a pull request.
+
+```rust
+// Bad: panic on a page the parser does not understand.
+let tag = token.tag().unwrap();
+
+// Good: skip the construct and keep the rest of the document.
+let Some(tag) = token.tag() else {
+    return;
+};
+```

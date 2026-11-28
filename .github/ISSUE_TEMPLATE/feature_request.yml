@@ -1,0 +1,22 @@
+name: Feature request
+description: Propose engine work, a workflow change, or a docs change.
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should change, and which part of the pipeline it belongs to.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This stays inside the aBrowser engine. It does not embed another browser engine.
+          required: true
+        - label: This does not relicense the repository or move copyright away from the repository owner.
+          required: true
